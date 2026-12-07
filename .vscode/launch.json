@@ -8,7 +8,7 @@
             "name": ".NET Core Launch (web)",
             "type": "coreclr",
             "request": "launch",
-            "preLaunchTask": "build",
+            "preLaunchTask": "dotnet-build-webapp",
             // If you have changed target frameworks, make sure to update the program path.
             "program": "${workspaceFolder}/AzureServiceTags.WebApp/bin/Debug/net10.0/AzureServiceTags.WebApp.dll",
             "args": [],
